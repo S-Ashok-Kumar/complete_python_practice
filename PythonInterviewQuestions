@@ -1,0 +1,169 @@
+1️⃣ Basics & Control Flow - Refer Package: PythonBasics
+----------------------------------------------------------------------------------
+01. Print numbers from 1 to N without using loops   - prime_1ton_no_loops_01.py     (Used Recursion)
+02. Swap two numbers without using a third variable - swap_two_nums_no_use_temp_02.py
+03. Check if a number is prime                      - prime_num_or_not_03.py
+04. Print all prime numbers between 1 and N         - all_prime_num_1toN_04.py
+05. Reverse a number/Reverse a string               - Reverse_a_num_str_05.py
+06. Check if a number is palindrome                 - palindrome_06.py
+07. Count digits in a number                        - count_digits_in_nums_07.py
+08. Sum of digits of a number                       - sum_of_digits_in_nums_08.py
+09. Find factorial using recursion                  - factorial_using_recursion_09.py
+10. Find factorial without recursion                - factorial_without_recursion_10.py
+11. Print Fibonacci series up to N                  - fibonacci_series_up_to_N_11.py
+12. Find nth Fibonacci number                       - nth_Fibonacci_number_12.py
+13. Check if a number is Armstrong                  - armstrong_number_13.py
+14. Find GCD of two numbers                         - GCD_or_HCF_of_two_nums_14.py
+15. Find LCM of two numbers                         - LCM_of_two_nums_15.py
+16. Print multiplication table of a number          - multiplication_table_of_a_number_16.py
+17. Count vowels and consonants in a string         - vowels_and_consonants_in_string_17.py
+18. Check leap year                                 - check_leap_year_18.py
+19. patterns
+    1. A square star pattern of size n              - square_pattern_19.1.py
+    2. Right-Angled Triangle (Left)                 - left_right_angled_triangle_19.2.py
+    3. Inverted Right-Angled Triangle (Left)        - inverted_left_right_angled_triangle_19.3.py
+    4. Right-Angled Triangle (Right)                - right_right_angled_triangle_19.4.py
+    5. Inverted Right-Angled Triangle (Right)       - inverted_right_right_angled_triangle_19.5.py
+    6. Pyramid Pattern                              - pyramid_pattern_19.6.py
+    7. Inverted Pyramid Pattern                     - inverted_pyramid_pattern_19.7.py
+    8. Diamond Pattern                              - diamond_pattern_19.8.py
+
+2️⃣ Strings (VERY IMPORTANT)
+----------------------------------------------------------------------------------
+01. Reverse a string                                - reverse_a_string_01.py
+02. Reverse words in a sentence                     - reverse_words_in_a_sentence_02.py
+03. Check if string is palindrome                   - string_palindrome_03.py
+04. Count frequency of each character in a sentence,
+    excluding spaces.                               - freq_of_each_char_in_str_04.py
+05. Find first non-repeating character              - first_non_repeating_character_05.py
+06. Remove duplicate characters                     - remove_duplicate_characters_06.py
+07. Check if two strings are anagrams               - two_strings_anagrams_or_not_07.py
+08. Find longest word in a string                   - longest_word_in_a_string_08.py
+09. Count words in a sentence                       - count_words_in_a_sentence_09.py
+10. Replace spaces with %20                         - replace_spaces_with_%20_10.py
+11. Find all substrings of a string                 - find_substr_of_a_str_11.py
+12. Find longest substring without repeating
+    characters.
+13. Check if string contains only digits            - string_contains_only_digits_13.py
+14. Capitalize first letter of each word
+15. Remove special characters from string
+16. Find second most frequent character
+17. Check if string rotation of another string
+18. Compress string (aaabb → a3b2)
+19. Expand compressed string (a3b2 → aaabb)
+
+3️⃣ Lists / Arrays
+----------------------------------------------------------------------------------
+Find largest and smallest element
+Find second largest element
+Remove duplicates from list
+Find missing number in list
+Find duplicate elements
+Rotate list left by K positions
+Rotate list right by K positions
+Merge two sorted lists
+Sort list without using sort()
+Find intersection of two lists
+Find union of two lists
+Move all zeros to end
+Find pair with given sum
+Find subarray with given sum
+Find maximum subarray sum (Kadane)
+Count occurrences of each element
+Flatten a nested list
+Split list into chunks
+Check if list is palindrome
+Find common elements in 3 lists
+
+4️⃣ Tuples & Sets
+----------------------------------------------------------------------------------
+Convert tuple to list and vice versa
+Remove duplicates using set
+Find common elements using set
+Check if two sets are disjoint
+Find symmetric difference
+Sort tuple of tuples by second element
+Find max and min in tuple
+
+5️⃣ Dictionaries (Interview Favorite)
+----------------------------------------------------------------------------------
+Count frequency of words in sentence
+Sort dictionary by value
+Find key with maximum value
+Invert dictionary
+Merge two dictionaries
+Remove keys with null values
+Find common keys in two dictionaries
+Group words with same length
+Group anagrams
+Create dictionary from two lists
+Find duplicate values in dictionary
+Convert list to dictionary with index
+Character frequency using dictionary
+
+6️⃣ Functions & Recursion
+----------------------------------------------------------------------------------
+Reverse string using recursion
+Find sum of list using recursion
+Check palindrome using recursion
+Find power of number using recursion
+Print numbers from N to 1 using recursion
+Count digits using recursion
+Flatten nested list using recursion
+Generate permutations of string
+Generate combinations of list
+
+7️⃣ OOP (Coding-based)
+----------------------------------------------------------------------------------
+Create class for Bank Account
+Implement inheritance example
+Override method in child class
+Implement encapsulation (private variables)
+Create custom exception
+Operator overloading example
+Singleton class implementation
+Abstract class example
+Method resolution order example
+
+8️⃣ File Handling
+----------------------------------------------------------------------------------
+Read file line by line
+Count number of lines in file
+Count words in file
+Find most frequent word in file
+Copy content from one file to another
+Remove blank lines from file
+Read last N lines of file
+Search word in file
+
+9️⃣ Lambda, Map, Filter, Reduce
+----------------------------------------------------------------------------------
+Find squares of list using map
+Filter even numbers using filter
+Sum of list using reduce
+Sort list of tuples using lambda
+Find max element using reduce
+Remove empty strings using filter
+
+🔟 Advanced / Logic Heavy
+----------------------------------------------------------------------------------
+Find all permutations of list
+Find all combinations of list
+Implement stack using list
+Implement queue using list
+Implement stack using deque
+Check balanced parentheses
+Evaluate postfix expression
+Find longest common prefix
+Find longest palindromic substring
+Implement binary search
+Implement merge sort
+Implement quick sort
+Find Kth largest element
+Find majority element
+Two-sum problem
+Three-sum problem
+Find duplicates without extra space
+Sliding window maximum
+Find intersection of sorted arrays
+Remove nth node from end (linked list logic)
