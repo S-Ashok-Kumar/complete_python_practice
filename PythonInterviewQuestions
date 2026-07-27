@@ -42,15 +42,15 @@
 09. Count words in a sentence                       - count_words_in_a_sentence_09.py
 10. Replace spaces with %20                         - replace_spaces_with_%20_10.py
 11. Find all substrings of a string                 - find_substr_of_a_str_11.py
-12. Find longest substring without repeating
+12. Find longest substring without repeating        - find_longest_substr_without_repeating_chars_12.py
     characters.
 13. Check if string contains only digits            - string_contains_only_digits_13.py
-14. Capitalize first letter of each word
-15. Remove special characters from string
-16. Find second most frequent character
-17. Check if string rotation of another string
-18. Compress string (aaabb → a3b2)
-19. Expand compressed string (a3b2 → aaabb)
+14. Capitalize first letter of each word            - capitalize_first_letter_of_each_word_14.py
+15. Remove special characters from string           - remove_special_chars_from_str_15.py
+16. Find second most frequent character             - second_most_frequent_char_16.py
+17. Check if string rotation of another string      - string_rotation_of_another_string_17.py
+18. Compress string (aaabb → a3b2)                  - compress_str_18.py
+19. Expand compressed string (a3b2 → aaabb)         - expand_str_19.py
 
 3️⃣ Lists / Arrays
 ----------------------------------------------------------------------------------
