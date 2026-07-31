@@ -1,4 +1,4 @@
-1️⃣ Basics & Control Flow - Refer Package: PythonBasics
+1️ Basics & Control Flow - Refer Package: PythonBasics
 ----------------------------------------------------------------------------------
 01. Print numbers from 1 to N without using loops   - prime_1ton_no_loops_01.py     (Used Recursion)
 02. Swap two numbers without using a third variable - swap_two_nums_no_use_temp_02.py
@@ -28,7 +28,7 @@
     7. Inverted Pyramid Pattern                     - inverted_pyramid_pattern_19.7.py
     8. Diamond Pattern                              - diamond_pattern_19.8.py
 
-2️⃣ Strings (VERY IMPORTANT)
+2️ Strings (VERY IMPORTANT)
 ----------------------------------------------------------------------------------
 01. Reverse a string                                - reverse_a_string_01.py
 02. Reverse words in a sentence                     - reverse_words_in_a_sentence_02.py
@@ -52,30 +52,30 @@
 18. Compress string (aaabb → a3b2)                  - compress_str_18.py
 19. Expand compressed string (a3b2 → aaabb)         - expand_str_19.py
 
-3️⃣ Lists / Arrays
+3️ Lists / Arrays
 ----------------------------------------------------------------------------------
-Find largest and smallest element
-Find second largest element
-Remove duplicates from list
-Find missing number in list
-Find duplicate elements
-Rotate list left by K positions
-Rotate list right by K positions
-Merge two sorted lists
-Sort list without using sort()
-Find intersection of two lists
-Find union of two lists
-Move all zeros to end
-Find pair with given sum
-Find subarray with given sum
-Find maximum subarray sum (Kadane)
-Count occurrences of each element
-Flatten a nested list
-Split list into chunks
-Check if list is palindrome
-Find common elements in 3 lists
+01. Find largest and smallest element               - largest_and_smallest_element_from_list_01.py
+02. Find second largest element                     - second_largest_element_from_list_02.py
+03. Remove duplicates from list                     -
+04. Find missing number in list                     -
+05. Find duplicate elements
+06. Rotate list left by K positions
+07. Rotate list right by K positions
+08. Merge two sorted lists
+09. Sort list without using sort()
+10. Find intersection of two lists
+11. Find union of two lists
+12. Move all zeros to end
+13. Find pair with given sum
+14. Find subarray with given sum
+15. Find maximum subarray sum (Kadane)
+16. Count occurrences of each element
+17. Flatten a nested list
+18. Split list into chunks
+19. Check if list is palindrome
+20.Find common elements in 3 lists
 
-4️⃣ Tuples & Sets
+4️ Tuples & Sets
 ----------------------------------------------------------------------------------
 Convert tuple to list and vice versa
 Remove duplicates using set
@@ -85,7 +85,7 @@ Find symmetric difference
 Sort tuple of tuples by second element
 Find max and min in tuple
 
-5️⃣ Dictionaries (Interview Favorite)
+5️ Dictionaries (Interview Favorite)
 ----------------------------------------------------------------------------------
 Count frequency of words in sentence
 Sort dictionary by value
@@ -101,7 +101,7 @@ Find duplicate values in dictionary
 Convert list to dictionary with index
 Character frequency using dictionary
 
-6️⃣ Functions & Recursion
+6️ Functions & Recursion
 ----------------------------------------------------------------------------------
 Reverse string using recursion
 Find sum of list using recursion
@@ -113,7 +113,7 @@ Flatten nested list using recursion
 Generate permutations of string
 Generate combinations of list
 
-7️⃣ OOP (Coding-based)
+7️ OOP (Coding-based)
 ----------------------------------------------------------------------------------
 Create class for Bank Account
 Implement inheritance example
@@ -125,7 +125,7 @@ Singleton class implementation
 Abstract class example
 Method resolution order example
 
-8️⃣ File Handling
+8️ File Handling
 ----------------------------------------------------------------------------------
 Read file line by line
 Count number of lines in file
@@ -136,7 +136,7 @@ Remove blank lines from file
 Read last N lines of file
 Search word in file
 
-9️⃣ Lambda, Map, Filter, Reduce
+9️ Lambda, Map, Filter, Reduce
 ----------------------------------------------------------------------------------
 Find squares of list using map
 Filter even numbers using filter
@@ -145,7 +145,7 @@ Sort list of tuples using lambda
 Find max element using reduce
 Remove empty strings using filter
 
-🔟 Advanced / Logic Heavy
+10 Advanced / Logic Heavy
 ----------------------------------------------------------------------------------
 Find all permutations of list
 Find all combinations of list

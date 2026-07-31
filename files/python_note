@@ -1,0 +1,13 @@
+| Item                             | Convention                      | Example                             |
+| -------------------------------- | ------------------------------- | ------------------------------------|
+| Class                            | PascalCase                      | BankAccount, Student, LibraryBook   |
+| Variable                         | snake_case                      | account_balance, employee_name      |
+| Function                         | snake_case                      | calculate_salary(), search_book()   |
+| Method                           | snake_case                      | withdraw(), deposit()               |
+| -Module (file)                    | snake_case                      | bank_account.py, student.py         |
+| -Package | Project Name | folder  | lowercase | snake_case          | bank, utilities, python_basics      |
+| Constant                         | UPPER_CASE                      | MAX_LIMIT, PI, DEFAULT_PORT         |
+| Instance Variable                | snake_case                      | self.balance, self.book_id          |
+| Class Variable                   | snake_case                      | interest_rate = 7.5                 |
+| Private Variable                 | _single_leading_underscore      | _password                           |
+| Name Mangling (strongly private) | __double_leading_underscore     | __pin                               |
