@@ -1,24 +1,9 @@
-word = "applesapples"
-empty_lis = []
+# Program to print numbers from 1 to N
 
-for i in range(len(word)):
-    empty_str = ""
+# Step 1: Input target number N
+N = int(input("Enter N: "))
 
-    for j in range(i, len(word)):
-        if word[j] not in empty_str:
-            empty_str += word[j]
-            print(empty_str)
-            empty_lis.append(empty_str)
-        else:
-            print(empty_str + word[j], "- False")
-            break
-
-print(empty_lis)
-
-longest_substr = empty_lis[0]
-
-for j in range(len(empty_lis)):
-    if len(longest_substr) < len(empty_lis[j]):
-        longest_substr = empty_lis[j]
-
-print("Longest Substring:", longest_substr)
+# Step 2: Loop from 1 to N
+# Note: range(1, N + 1) stops right before N + 1
+for i in range(1, N + 1):
+    print(i, end=" ")

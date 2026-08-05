@@ -1,0 +1,112 @@
+What is a .gitignore file?
+---------------------------
+    A .gitignore file tells Git:
+    These files or folders should be ignored. Don't track them, don't stage them, and don't include them in commits.
+
+Why do we need .gitignore?
+--------------------------
+    In a project, not every file should be uploaded to GitHub.
+    For example:
+    -------------
+        PythonPractice/
+        │
+        ├── .venv/
+        ├── __pycache__/
+        ├── .idea/
+        ├── main.py
+        ├── README.md
+        └── requirements.txt
+
+        | File/Folder      | Track?  | Reason                                      |
+        | ---------------- | ------- | --------------------------------------------|
+        | main.py          | ✅ Yes  | Your source code                            |
+        | README.md        | ✅ Yes  | Project documentation                       |
+        | requirements.txt | ✅ Yes  | Lists project dependencies                  |
+        | .venv/           | ❌ No   | Virtual environment; anyone can recreate it |
+        | __pycache__/     | ❌ No   | Automatically generated Python bytecode     |
+        | .idea/           | ❌ No   | PyCharm IDE settings, usually personal      |
+
+        Instead of deleting these files, we tell Git to ignore them.
+
+How is .gitignore created?
+---------------------------
+    It's just a plain text file named exactly:
+        .gitignore
+
+In PyCharm
+-----------
+    Create a new file named:
+    .gitignore
+
+
+Real-time Example:
+------------------
+    You're working on a Python project.
+
+    Repository:
+        PythonPractice/
+        │
+        ├── .venv/
+        ├── __pycache__/
+        ├── .idea/
+        ├── login.py
+        ├── database.py
+        └── README.md
+
+    add in .gitignore:
+        .venv/
+        __pycache__/
+        .idea/
+
+    When you run:
+        git add .
+
+    Only these files are staged:
+        login.py
+        database.py
+        README.md
+        .gitignore
+    Everything else is ignored.
+
+Ignore a file which is present inside folder/s
+-----------------------------------------------
+    Suppose your repository is:
+
+    PythonPractice/
+    │
+    ├── .gitignore
+    ├── folder1/
+    │   ├── test.py
+    │   └── temp.py
+    │
+    ├── folder2/
+    │   └── test.py
+    │
+    └── main.py
+
+    Case 1: Ignore a specific file in a specific folder
+        -Ignore only folder1/test.py:
+            folder1/test.py
+
+        -Ignore only folder1/temp.py:
+            folder1/temp.py
+
+    Case 2: Ignore all test.py files anywhere
+        **/test.py
+
+        This ignores:
+            folder1/test.py
+            folder2/test.py
+            src/utils/test.py
+
+    Case 3: Ignore all .py files inside one folder
+        folder1/*.py
+
+        This ignores:
+            folder1/test.py
+            folder1/temp.py
+            folder1/login.py
+
+        but not:
+            folder2/test.py
+            main.py

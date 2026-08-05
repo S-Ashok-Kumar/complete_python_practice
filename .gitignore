@@ -1,2 +1,6 @@
 .idea/
 .venv/
+
+# Ignore specific Python files
+test.py
+temp.py

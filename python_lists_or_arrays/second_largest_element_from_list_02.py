@@ -41,12 +41,12 @@ Output:
 Largest Element        : 25
 Second Largest Element : 15
 
-Example 8: Two Equal Elements
+@Example 8: Two Equal Elements
 Input : [20, 20]
 Output:
 Second Largest Element does not exist.
 
-Example 9: Largest at Beginning
+@Example 9: Largest at Beginning
 Input : [90, 40, 60, 70, 80]
 Output:
 Largest Element        : 90
@@ -58,3 +58,19 @@ Output:
 Largest Element        : 95
 Second Largest Element : 45
 """
+
+# numbers = [12, 45, 7, 89, 23, 5, 67]
+numbers = [15, 25, 35, 45, 95]
+
+first_largest = numbers[0] # 12, 12, 45, 45, 89, 89, 89
+second_largest = numbers[0] # 12, 12, 12, 12, 45, 45, 45
+
+for num in numbers:
+    if num > first_largest: # 12>12*, 45>12, 7>45*, 89>45, 23>89*, 5>89*, 67>89*
+        second_largest = first_largest # 12, 45
+        first_largest = num # 45, 89
+    elif num > second_largest and num != first_largest: # 12>12&12!=99*, 7>12&7!=89*, 23>45&23!=89*, 5>45&5!=89*, 67>45&67!=89
+        second_largest = num # 67
+
+print("First Largest Number: ", first_largest)
+print("Second Largest Number: ", second_largest)

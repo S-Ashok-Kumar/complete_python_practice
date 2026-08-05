@@ -56,7 +56,7 @@
 ----------------------------------------------------------------------------------
 01. Find largest and smallest element               - largest_and_smallest_element_from_list_01.py
 02. Find second largest element                     - second_largest_element_from_list_02.py
-03. Remove duplicates from list                     -
+03. Remove duplicates from list                     - remove_duplicates_from_list_03.py
 04. Find missing number in list                     -
 05. Find duplicate elements
 06. Rotate list left by K positions
