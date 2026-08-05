@@ -2,5 +2,5 @@
 .venv/
 
 # Ignore specific Python files
-test.py
-temp.py
+rough_work.py
+rough_work2.py
